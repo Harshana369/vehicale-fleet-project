@@ -1,5 +1,5 @@
 #No modules
 node_modules
-.env
 
 config
+config.bat
